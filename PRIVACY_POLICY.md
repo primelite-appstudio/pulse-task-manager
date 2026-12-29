@@ -24,4 +24,4 @@ The **Export diagnostics** button in Settings generates a plain-text report on y
 All settings and session metrics stay locally inside the App's private storage (`allowBackup="false"`). Uninstalling the App or clearing its storage permanently deletes all local data.
 
 ## 5. Contact
-For privacy questions or support, please contact: *(email to be added upon confirmation)*
+For privacy questions or support, please contact: aytheophilus.pms@gmail.com
