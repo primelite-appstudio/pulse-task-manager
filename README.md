@@ -19,7 +19,7 @@
 ## Features
 
 - **100% Offline & Private** — No `INTERNET` permission, no trackers, no ads. All telemetry stays on your device.
-- **AccuBattery-style Battery Monitor** — Dynamic color-coded circular gauge (Green = Full, Cyan = Charging, Amber = Discharging, Red = Low), live power (W), current (mA), voltage (mV), temperature (°C), charge counter, charge-session capacity estimation, screen-on/screen-off drain tracking, and optional **Full Charge Alert (100%)** notification with sound.
+- **Battery Monitor** — Dynamic color-coded circular gauge (Green = Full, Cyan = Charging, Amber = Discharging, Red = Low), live power (W), current (mA), voltage (mV), temperature (°C), charge counter, charge-session capacity estimation, screen-on/screen-off drain tracking, and optional **Full Charge Alert (100%)** notification with sound.
 - **Modern System Dashboard** — Rolling RAM & Battery sparkline graphs, internal storage usage, chipset, CPU cores, live clock speeds (where readable), uptime, and complete sensor list.
 - **Apps & Processes (Basic + Optional Shizuku Mode)** — Search, filter (`All`, `User`, `System`, `Running`, `Idle`, `Stopped`, `Frozen`), and sort installed apps. Tapping an app safely opens Android App Info (never launches it). Optional **Shizuku** integration unlocks live CPU%, RAM (MB), `Pause BG`, `Freeze` / `Unfreeze`, `Force Stop` (protected system packages blocked), and `dumpsys batterystats` wake locks & drain bars.
 - **Optional Background Battery Monitor** — User-controlled foreground service with **Auto-start on Boot** toggle in Settings.
